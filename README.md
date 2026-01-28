@@ -1,6 +1,6 @@
 ## ⚡ Password hide and show | Task 10
 
-    A simle form in Javascript which shows and hides password with validation
+    A simple form in Javascript which shows and hides password with validation
 
 ### 📒 Stacks used:
 
